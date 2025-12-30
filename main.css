@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.menu_bar{
+    background-color: rgb(20, 20, 134);
+}
+a:focus,
+a.text-light:focus,
+a.nav-link:focus,
+a.dropdown-item:focus {
+    color:red !important;
+}
+a{
+    text-decoration: none;
+}
+.info_text{
+    width: 20%;
+}
+.type{
+    background-color: purple;
+}
+.btn[type=submit]{
+    width: 100px;
+}
+.hovering{
+    transform: translateY(100%);
+    z-index: 1;
+    visibility: hidden;
+}
+.box:hover .hovering{
+    transition:all 0.5s;
+    transform: translateY(0%);
+    visibility: visible;   
+}
+.box:hover .hovering-hidden{
+    visibility:hidden;
+}
